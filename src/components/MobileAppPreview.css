@@ -1,0 +1,159 @@
+.fgai-app {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.fgai-app__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fgai-app__list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.fgai-app__list li svg {
+  color: var(--grad-purple);
+}
+
+.fgai-app__badges {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.fgai-app__badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.fgai-app__badge:hover {
+  border-color: var(--grad-purple-soft);
+  transform: translateY(-2px);
+}
+
+.fgai-app__badge div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.fgai-app__badge span {
+  font-size: 9.5px;
+  color: var(--color-text-faint);
+}
+
+.fgai-app__badge strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fgai-app__phones {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: -20px;
+  position: relative;
+  min-height: 380px;
+}
+
+.fgai-phone {
+  width: 170px;
+  height: 340px;
+  border-radius: 32px;
+  background: linear-gradient(160deg, #1a1a2e, #0f0f1e);
+  border: 6px solid #14142b;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  opacity: 0;
+  transform: translateY(40px) rotate(-6deg);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+
+.fgai-phone:nth-child(1) {
+  margin-right: -50px;
+  transform: translateY(40px) rotate(-10deg);
+}
+
+.fgai-phone:nth-child(3) {
+  margin-left: -50px;
+  transform: translateY(40px) rotate(10deg);
+}
+
+.fgai-phone--front {
+  z-index: 2;
+  height: 370px;
+  transform: translateY(40px) scale(1.02);
+}
+
+.fgai-app__phones.fgai-in-view .fgai-phone {
+  opacity: 1;
+  transform: translateY(0) rotate(-6deg);
+}
+
+.fgai-app__phones.fgai-in-view .fgai-phone:nth-child(1) {
+  transform: translateY(0) rotate(-10deg);
+}
+
+.fgai-app__phones.fgai-in-view .fgai-phone:nth-child(3) {
+  transform: translateY(0) rotate(10deg);
+}
+
+.fgai-app__phones.fgai-in-view .fgai-phone--front {
+  transform: translateY(0) scale(1.02);
+}
+
+.fgai-phone__notch {
+  width: 60px;
+  height: 16px;
+  background: #14142b;
+  border-radius: 0 0 12px 12px;
+  margin: 0 auto;
+}
+
+.fgai-phone__screen {
+  margin: 20px 14px;
+  height: calc(100% - 60px);
+  border-radius: 20px;
+  background: var(--gradient-brand);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .fgai-app {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .fgai-app__list,
+  .fgai-app__badges {
+    align-items: center;
+  }
+  .fgai-app__list {
+    align-items: center;
+  }
+  .fgai-app__badges {
+    justify-content: center;
+  }
+}

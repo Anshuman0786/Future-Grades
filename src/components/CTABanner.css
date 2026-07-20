@@ -1,0 +1,74 @@
+.fgai-cta {
+  position: relative;
+  overflow: hidden;
+  background: var(--gradient-brand-diagonal);
+  padding: 100px 0;
+}
+
+.fgai-cta__blob-a {
+  width: 360px;
+  height: 360px;
+  background: #ffffff;
+  opacity: 0.12;
+  top: -120px;
+  left: 10%;
+}
+
+.fgai-cta__blob-b {
+  width: 320px;
+  height: 320px;
+  background: #ffffff;
+  opacity: 0.1;
+  bottom: -140px;
+  right: 8%;
+}
+
+.fgai-cta__inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 640px;
+}
+
+.fgai-cta__title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.fgai-cta__subtitle {
+  margin-top: 16px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.fgai-cta__actions {
+  margin-top: 34px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.fgai-cta__btn-light {
+  background: #fff;
+  color: var(--grad-purple);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+}
+
+.fgai-cta__btn-light:hover {
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.22);
+}
+
+.fgai-cta__btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+}
+
+.fgai-cta__btn-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}

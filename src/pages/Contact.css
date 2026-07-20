@@ -1,0 +1,72 @@
+.fgai-contact {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 32px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.fgai-contact__form {
+  padding: 36px;
+}
+
+.fgai-contact__textarea {
+  align-items: flex-start;
+  padding: 10px 14px;
+}
+
+.fgai-contact__textarea textarea {
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 14px;
+  width: 100%;
+  resize: vertical;
+  font-family: inherit;
+  color: var(--color-text);
+}
+
+.fgai-contact__success {
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #16a34a;
+  text-align: center;
+}
+
+.fgai-contact__info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fgai-contact__info-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  color: var(--grad-purple);
+}
+
+.fgai-contact__info-item div {
+  display: flex;
+  flex-direction: column;
+}
+
+.fgai-contact__info-item span {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  font-weight: 600;
+}
+
+.fgai-contact__info-item strong {
+  font-size: 14px;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .fgai-contact {
+    grid-template-columns: 1fr;
+  }
+}

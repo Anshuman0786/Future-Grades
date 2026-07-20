@@ -1,0 +1,202 @@
+.fgai-course-hero {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+
+.fgai-course-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.fgai-course-hero__icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-brand);
+  color: #fff;
+  box-shadow: var(--shadow-brand);
+}
+
+.fgai-course-hero__lead {
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+.fgai-course-hero__ctas {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.fgai-course-hero__stats {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.fgai-course-hero__stat {
+  padding: 16px;
+  text-align: center;
+}
+
+.fgai-course-hero__stat strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 800;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.fgai-course-hero__stat span {
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+/* Syllabus */
+.fgai-course-syllabus {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.fgai-course-syllabus__subject {
+  padding: 24px;
+}
+
+.fgai-course-syllabus__subject h3 {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--grad-purple);
+}
+
+.fgai-course-syllabus__topics {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fgai-course-syllabus__topics span {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+}
+
+/* AI-does list */
+.fgai-course-ai {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.fgai-course-ai__item {
+  display: flex;
+  gap: 12px;
+  padding: 18px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.fgai-course-ai__item svg {
+  color: var(--grad-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.fgai-course-ai__item p {
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.fgai-course-ai__item strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 3px;
+}
+
+/* Study plan */
+.fgai-course-plan {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fgai-course-plan__row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 18px;
+  padding: 16px 20px;
+  align-items: center;
+}
+
+.fgai-course-plan__row strong {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--grad-purple);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.fgai-course-plan__row span {
+  font-size: 13.5px;
+  color: var(--color-text);
+}
+
+/* Explore other tracks */
+.fgai-course-other {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.fgai-course-other__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+.fgai-course-other__item svg:first-child {
+  color: var(--grad-purple);
+  flex-shrink: 0;
+}
+
+.fgai-course-other__item svg:last-child {
+  margin-left: auto;
+  color: var(--color-text-faint);
+}
+
+@media (max-width: 900px) {
+  .fgai-course-hero__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .fgai-course-syllabus,
+  .fgai-course-ai,
+  .fgai-course-other {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,106 @@
+.fgai-courses-hero {
+  padding-bottom: 24px;
+}
+
+.fgai-courses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.fgai-course-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 28px;
+  align-items: center;
+  padding: 32px;
+}
+
+.fgai-course-row__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-brand);
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.fgai-course-row__title {
+  margin-top: 4px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.fgai-course-row__overview {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+  max-width: 62ch;
+}
+
+.fgai-course-row__benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 16px;
+}
+
+.fgai-course-row__benefits li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.fgai-course-row__benefits li svg {
+  color: var(--grad-blue);
+}
+
+.fgai-course-row__stats {
+  display: flex;
+  gap: 28px;
+  margin-top: 18px;
+}
+
+.fgai-course-row__stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.fgai-course-row__stat strong {
+  font-size: 17px;
+  font-weight: 800;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.fgai-course-row__stat span {
+  font-size: 11px;
+  color: var(--color-text-faint);
+  font-weight: 600;
+}
+
+.fgai-course-row__cta {
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .fgai-course-row {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .fgai-course-row__cta {
+    width: 100%;
+  }
+  .fgai-course-row__cta .fgai-btn {
+    width: 100%;
+  }
+}

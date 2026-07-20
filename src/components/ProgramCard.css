@@ -1,0 +1,76 @@
+.fgai-program-card {
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.fgai-program-card__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-brand);
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.fgai-program-card__title {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.fgai-program-card__tagline {
+  margin-top: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--grad-purple);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.fgai-program-card__desc {
+  margin-top: 14px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.fgai-program-card__benefits {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.fgai-program-card__benefits li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.fgai-program-card__benefits li svg {
+  color: var(--grad-blue);
+  flex-shrink: 0;
+}
+
+.fgai-program-card__cta {
+  margin-top: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--grad-purple);
+  transition: gap var(--transition-fast);
+}
+
+.fgai-program-card:hover .fgai-program-card__cta {
+  gap: 10px;
+}
